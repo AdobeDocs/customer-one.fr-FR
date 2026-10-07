@@ -5,22 +5,27 @@ exl-id: bfee66b5-d7bb-4ecb-8d22-efb68611ecc8
 TQID: https://experienceleague.adobe.com/dINx5tcEsTAUsH7bnbtHTcW8FUnnUHBeiqitGqeaMps
 product_v2:
   - id: d0a3eab4-7b10-4d96-a71e-6c0f8e7b7c87
+    internal-label: CX Enterprise
 feature_v2:
   - id: fdbb8fc9-ffa3-4b86-88fe-aa4c5a3e1bc6
+    internal-label: Administration
 subfeature_v2:
   - id: b75843fa-0a67-4a44-a6b1-cc627b0481dc
+    internal-label: Support
   - id: bdea9bc8-5600-45db-b85e-d74bb59dfcff
+    internal-label: Organizations, Organizations (AEC)
   - id: d901b097-46a8-4d66-aaed-6f7b45e5d1de
+    internal-label: Onboarding
   - id: f1299f18-ec4b-4531-b2a2-df3b94ff9a68
+    internal-label: User management
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: e207478785c98785a86838cfb2bd34ec82029436
+    internal-label: Administration
+source-git-commit: 946890c211dddb04752df2e6b53d13c4b2e0913c
 workflow-type: tm+mt
-source-wordcount: 1647
+source-wordcount: '1647'
 ht-degree: 97%
-
 ---
-
 # Rôles administratifs
 
 Avec Adobe Admin Console, les entreprises peuvent définir une hiérarchie administrative flexible qui permet une gestion affinée de l’accès et de l’utilisation des produits Adobe. Un ou plusieurs administrateurs système, configurés pendant le processus d’intégration d’entreprise, se trouvent en haut de la hiérarchie. Ces administrateurs système peuvent déléguer des responsabilités à d’autres administrateurs tout en conservant un contrôle global.
@@ -121,7 +126,8 @@ Pour ajouter ou inviter un administrateur système :
 
 ![image d’administrateur Équipe](assets/teams-admin.png)
 
-Comme tous les utilisateurs d’une organisation de type Équipe sont des utilisateurs disposant d’un ID professionnel, ils reçoivent une invitation par e-mail concernant les nouveaux privilèges d’administrateur de la part de `message@adobe.com`.Les utilisateurs doivent cliquer sur Commencer dans l’e-mail pour rejoindre l’organisation.
+Comme tous les utilisateurs d’une organisation de type Équipe sont des utilisateurs disposant d’un ID professionnel, ils reçoivent une invitation par e-mail concernant les nouveaux privilèges d’administrateur de la part de `message@adobe.com`.
+Les utilisateurs doivent cliquer sur Commencer dans l’e-mail pour rejoindre l’organisation.
 
 Dans le cadre du processus de connexion, les utilisateurs peuvent être invités à configurer un profil Adobe s’ils n’en ont pas déjà un. Si plusieurs profils sont associés à leur e-mail, les utilisateurs doivent choisir « Rejoindre l’équipe » (si vous y êtes invité), puis sélectionner le profil associé à la nouvelle organisation.
 

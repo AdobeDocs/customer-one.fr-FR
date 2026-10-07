@@ -6,13 +6,12 @@ exl-id: 6d0653a9-3a2a-4747-b8ec-bea48597cf01
 TQID: https://experienceleague.adobe.com/7A-slw01d3JP1PTJsx-JxobzrwWPCGdQgwT2T2B8QAA
 product_v2:
   - id: d0a3eab4-7b10-4d96-a71e-6c0f8e7b7c87
-source-git-commit: e207478785c98785a86838cfb2bd34ec82029436
+    internal-label: CX Enterprise
+source-git-commit: 946890c211dddb04752df2e6b53d13c4b2e0913c
 workflow-type: tm+mt
-source-wordcount: 459
+source-wordcount: '459'
 ht-degree: 100%
-
 ---
-
 # Nouvelle expérience du service clientèle d’Adobe
 
 Nous tenons à nos clients et nous efforçons de leur permettre d’obtenir plus facilement de l’aide du service clientèle d’Adobe. Adobe s’efforce d’améliorer la manière dont vous recevez l’aide de l’assistance clientèle pour Adobe Analytics, Target et Audience Manager, et ce, en rationalisant l’expérience d’utilisation par le biais d’un portail d’assistance à accès unique : Adobe Admin Console. Cette transition vous offrira une plus grande visibilité de l’historique de vos services et vous permettra de demander de l’aide par téléphone, sur le web et par chat, via une plateforme unifiée. Ces changements sont prévus pour avril 2022.
