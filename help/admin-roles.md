@@ -44,7 +44,7 @@ La hiérarchie administrative peut être utilisée en fonction des besoins uniqu
 
 >[!NOTE]
 >
->La hiérarchie administrative ne s’applique pas aux clients Équipe. Les clients Équipe ne disposent que d’un seul rôle **Administrateur système**. Le propriétaire du contrat (_précédemment appelé&#x200B;**Administrateur principal**_) est l’administrateur système qui a accès aux détails du contrat et à l’historique de facturation. Si vous êtes le propriétaire actuel du contrat, vous pouvez nommer un administrateur système existant (_ précédemment appelé **Administrateur secondaire**_) en tant que propriétaire du contrat.
+>La hiérarchie administrative ne s’applique pas aux clients Équipe. Les clients Équipe ne disposent que d’un seul rôle **Administrateur système**. Le propriétaire du contrat (_précédemment appelé&#x200B;**Administrateur principal**&#x200B;_) est l’administrateur système qui a accès aux détails du contrat et à l’historique de facturation. Si vous êtes le propriétaire actuel du contrat, vous pouvez nommer un administrateur système existant (_ précédemment appelé **Administrateur secondaire**&#x200B;_) en tant que propriétaire du contrat.
 
 ![image des admins](assets/storage_admin.png)
 
